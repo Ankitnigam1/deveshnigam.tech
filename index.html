@@ -176,7 +176,9 @@ body.busy .hint{visibility:hidden}
 .gal-head .tagline{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);background:rgba(255,255,255,.48);border:1px solid var(--glass-brd);border-radius:999px;padding:6px 12px;backdrop-filter:blur(16px) saturate(1.55);-webkit-backdrop-filter:blur(16px) saturate(1.55)}
 .gal-head h2{margin-top:6px}
 .gal-head .stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-.gal-stage{position:relative;margin-top:22px;border-radius:20px;background:#0c120e;overflow:hidden;height:min(76vh,680px);height:min(76dvh,680px);border:1px solid rgba(16,40,30,.3);box-shadow:0 24px 50px rgba(16,40,30,.18)}
+.gal-stage{position:relative;margin-top:22px;border-radius:20px;background:#0c120e;overflow:hidden;height:min(76vh,680px);height:min(76dvh,680px);border:1px solid rgba(16,40,30,.3);box-shadow:0 24px 50px rgba(16,40,30,.18);transition:height .35s ease,max-width .35s ease}
+/* portrait items (9:16) get a tall, centred stage so the video shows in its own aspect ratio, large */
+.gal-stage.portrait{height:min(84vh,800px);height:min(84dvh,800px);max-width:500px;margin-left:auto;margin-right:auto}
 .gal-stage img,.gal-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .gal-stage video{cursor:pointer}
 .gal-stage .wm-tag{position:absolute;right:12px;bottom:12px;z-index:3;background:rgba(255,255,255,.78);backdrop-filter:blur(8px);border-radius:999px;padding:5px 11px;font-size:11px;font-weight:800;letter-spacing:.08em;color:#26332d;pointer-events:none}
@@ -425,7 +427,7 @@ body.busy .hint{visibility:hidden}
       <button class="btn btn-exit" id="btnExit" type="button">← my studio</button>
       <div class="brand">DEVESH&nbsp;NIGAM</div>
       <nav>
-        <a href="#g-caroline" data-scroll>Work</a><a href="#skills" data-scroll>Skills</a><a href="#services" data-scroll>Services</a>
+        <a href="#g-ai-ads" data-scroll>Work</a><a href="#skills" data-scroll>Skills</a><a href="#services" data-scroll>Services</a>
         <a href="#story" data-scroll>Story</a><a href="#contact" data-scroll>Contact</a>
       </nav>
       <a class="btn btn-solid" href="#contact" data-scroll>Hire me</a>
@@ -436,9 +438,9 @@ body.busy .hint{visibility:hidden}
         <div class="p-kicker">Social Media · AI Content Creation</div>
         <h1>Hi, I'm Devesh.<br />I am a</h1>
         <div class="role-card"><span id="roleText">Social Media Manager</span></div>
-        <p class="p-lede">I'm Devesh Nigam — a Delhi-based Social Media Manager and AI Content Creator with deep, advanced knowledge of AI content creation, AI image generation and AI video generation. I train AI models — fine-tuned until they look truly real — and build hyper-realistic AI influencers from scratch, including Caroline Langford, who won 75.7K followers in her very first month. For 3+ years I've also grown pages audiences can't scroll past. Bring me an idea; I'll bring you content that stops the scroll.</p>
+        <p class="p-lede">I'm Devesh Nigam — a Delhi-based Social Media Manager and AI Content Creator with deep, advanced knowledge of AI content creation, AI image generation and AI video generation. I train AI models — fine-tuned until they look truly real — and build hyper-realistic AI influencers from scratch, including Caroline Langford, who won 75.7K followers in her very first month. My newest work is AI video ads — seven AI-generated ads for beauty, fashion and saree brands, shown first in the work below. For 3+ years I've also grown pages audiences can't scroll past. Bring me an idea; I'll bring you content that stops the scroll.</p>
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px">
-          <a class="btn btn-solid" href="#g-caroline" data-scroll>See the work</a>
+          <a class="btn btn-solid" href="#g-ai-ads" data-scroll>See the work</a>
           <a class="btn btn-ghost" href="#contact" data-scroll>Discuss a project</a>
         </div>
       </div>
@@ -460,7 +462,7 @@ body.busy .hint{visibility:hidden}
       <h2>What I do</h2>
       <p class="sub">One creator, the full growth stack — led by advanced AI content creation and social media growth, with strategy and posting handled end to end by the same person behind every result on this page.</p>
       <div class="skills-list">
-        <div class="skill-row"><span class="no">01</span><span class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.5 12.6 9l4.5 1.6-4.5 1.6L11 16.7l-1.6-4.5L4.9 10.6 9.4 9Z"/><path d="M18.6 15.2l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9Z"/><path d="M18.8 3.6l.5 1.4 1.4.5-1.4.5-.5 1.4-.5-1.4-1.4-.5 1.4-.5Z"/></svg></span><h3>AI Content Creation</h3><span class="lvl">Expert</span><p>Advanced, deep knowledge across AI content creation, AI image generation and AI video generation. I train AI-generated models — fine-tuned until they are hyper-realistic — and direct them end to end: face, wardrobe, world and posting rhythm. I created four AI models — Vaani Garg, Caroline Langford, Shrishti and Genie — and Caroline won 75.7K followers in her first month. That same AI craft powers The Last Ember, my AI film built shot by shot.</p></div>
+        <div class="skill-row"><span class="no">01</span><span class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.5 12.6 9l4.5 1.6-4.5 1.6L11 16.7l-1.6-4.5L4.9 10.6 9.4 9Z"/><path d="M18.6 15.2l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9Z"/><path d="M18.8 3.6l.5 1.4 1.4.5-1.4.5-.5 1.4-.5-1.4-1.4-.5 1.4-.5Z"/></svg></span><h3>AI Content Creation</h3><span class="lvl">Expert</span><p>Advanced, deep knowledge across AI content creation, AI image generation and AI video generation. I train AI-generated models — fine-tuned until they are hyper-realistic — and direct them end to end: face, wardrobe, world and posting rhythm. I created four AI models — Vaani Garg, Caroline Langford, Shrishti and Genie — and Caroline won 75.7K followers in her first month. That same AI craft powers The Last Ember, my AI film built shot by shot — and my AI video ads: seven AI-generated ads across beauty, fashion and saree campaigns for THE UNREAL HUMAN, at the top of my work below.</p></div>
         <div class="skill-row"><span class="no">02</span><span class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v15.5h16"/><path d="M7.5 14.8 11 10.6l2.8 2.4 4.4-5.2"/><path d="M14.9 7.6h3.4v3.4"/></svg></span><h3>Social Media Management</h3><span class="lvl">Expert</span><p>Page growth run like a business and measured like one — strategy, content, scheduling and optimisation under one roof. Proof: The Family with Baby — 573K views in 30 days, and a 1.4M-view reel on Try New Things.</p></div>
         <div class="skill-row"><span class="no">03</span><span class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M7 9.3 10.2 12 7 14.7M12.8 15.2H17"/></svg></span><h3>Prompt Engineering</h3><span class="lvl">Strong</span><p>The prompting behind my AI image and video generation — prompts that do far more than produce one lucky frame: they hold a trained model's face, an outfit and an entire world consistent across a whole campaign.</p></div>
         <div class="skill-row"><span class="no">04</span><span class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 19.5 5.6 15 16.9 3.7a2.05 2.05 0 0 1 2.9 0l.5.5a2.05 2.05 0 0 1 0 2.9L9 18.4Z"/><path d="M14.8 5.8l3.4 3.4M3.5 21.5h17"/></svg></span><h3>Content Writing</h3><span class="lvl">Strong</span><p>Scripts, hooks, captions and ad copy with one job: stop the scroll, hold the attention, and move the reader to act.</p></div>
@@ -1069,9 +1071,21 @@ $all('.door').forEach(function(b){
 });
 
 /* ================= WORK GALLERIES ================= */
-function V(src, poster, cap){ return {t:'v', src:src, poster:poster, cap:cap}; }
+function V(src, poster, cap, ar){ return {t:'v', src:src, poster:poster, cap:cap, ar:ar || ''}; }
 function I(src, cap){ return {t:'i', src:src, cap:cap}; }
 var GALLERIES = [
+{ id:'g-ai-ads', tag:'AI Video Ads · AI-Generated', title:'AI Video Ads',
+  desc:'The newest work first: seven AI-generated video ads, created end to end by me for THE UNREAL HUMAN \u2014 three beauty ads, one Finance Bank commercial with three models, and three saree ads. Every ad is fully AI-generated: the models, the scenes and the motion. Landscape ads play in 16:9 and the saree ads in their original vertical 9:16 \u2014 use the side arrows (or swipe) to go through all seven.',
+  stats:['7 AI video ads','3 beauty \u00b7 1 finance \u00b7 3 saree','AI-generated \u00b7 THE UNREAL HUMAN'],
+  items:[
+    V('assets/asset-061.mp4','assets/asset-068.jpg','Beauty ad \u2014 skincare serum, close-up application'),
+    V('assets/asset-062.mp4','assets/asset-069.jpg','Finance Bank commercial \u2014 three models'),
+    V('assets/asset-063.mp4','assets/asset-070.jpg','Saree ad \u2014 model in the red & green embroidered saree','v'),
+    V('assets/asset-064.mp4','assets/asset-071.jpg','Saree ad \u2014 pink & gold embroidered saree, fabric close-up','v'),
+    V('assets/asset-065.mp4','assets/asset-072.jpg','Beauty ad \u2014 Vitamin C serum, rose petals & drops'),
+    V('assets/asset-066.mp4','assets/asset-073.jpg','Saree ad \u2014 model close-up','v'),
+    V('assets/asset-067.mp4','assets/asset-074.jpg','Beauty ad \u2014 model with a pink rose')
+  ]},
 { id:'g-caroline', tag:'AI Influencer · Instagram', title:'Caroline Langford',
   desc:'Meet the influencer who doesn\u2019t exist — and the audience that keeps growing anyway. Caroline is an AI model I created and trained — fine-tuned to stay hyper-realistic and consistent — and run end to end: face, wardrobe, locations, captions and posting rhythm. Browse every photo and video in the slider — her real Instagram numbers are showcased right below it.',
   stats:['75.7K followers / 1 month','Fashion · Beauty','17 photos · 3 videos'],
@@ -1264,6 +1278,7 @@ function show(obj, i){
   var items = obj.g.items, n = items.length;
   obj.i = ((i % n) + n) % n;
   var it = items[obj.i];
+  obj.stage.classList.toggle('portrait', it.ar === 'v');
   try{ obj.vid.pause(); }catch(e){}
   obj.loadEl.classList.remove('show');
   if(it.t === 'i'){
